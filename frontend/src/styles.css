@@ -1,0 +1,237 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef2f7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* ---------------- LOGIN ---------------- */
+
+.card{
+    width:360px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    text-align:center;
+}
+
+.card h2{
+    margin-bottom:20px;
+    color:#ff7f50;
+}
+
+.card input{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    outline:none;
+    margin-bottom:20px;
+    font-size:15px;
+}
+
+.card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#ff7f50;
+    color:white;
+    font-size:16px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card button:hover{
+    background:#ff6433;
+}
+
+/* ---------------- CHAT ---------------- */
+
+.wrap{
+    width:400px;
+    height:700px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+/* Header */
+
+.top{
+    background:#ff7f50;
+    color:white;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.top b{
+    font-size:18px;
+}
+
+.top button{
+    background:white;
+    color:#ff7f50;
+    border:none;
+    padding:8px 16px;
+    border-radius:20px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* Chat Area */
+
+.msgs{
+    flex:1;
+    overflow-y:auto;
+    padding:15px;
+    background:#f8f8f8;
+}
+
+/* Common Bubble */
+
+.me,
+.other{
+    max-width:75%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:18px;
+    animation:fade .3s;
+}
+
+.me{
+
+    background:#ff7f50;
+    color:white;
+
+    margin-left:auto;
+
+    border-bottom-right-radius:5px;
+}
+
+.other{
+
+    background:white;
+    color:#333;
+
+    border-bottom-left-radius:5px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.me b,
+.other b{
+    display:block;
+    margin-bottom:5px;
+    font-size:14px;
+}
+
+.me small,
+.other small{
+    display:block;
+    margin-top:5px;
+    font-size:11px;
+    opacity:.7;
+}
+
+/* Bottom Input */
+
+.send{
+
+    display:flex;
+
+    padding:15px;
+
+    background:white;
+
+    border-top:1px solid #eee;
+}
+
+.send input{
+
+    flex:1;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#f1f1f1;
+
+    outline:none;
+
+    font-size:15px;
+}
+
+.send button{
+
+    margin-left:10px;
+
+    border:none;
+
+    background:#ff7f50;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.send button:hover{
+
+    background:#ff6433;
+}
+
+/* Scrollbar */
+
+.msgs::-webkit-scrollbar{
+    width:5px;
+}
+
+.msgs::-webkit-scrollbar-thumb{
+    background:#ccc;
+    border-radius:20px;
+}
+
+/* Animation */
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+        transform:translateY(10px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
